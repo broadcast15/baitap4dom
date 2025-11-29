@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bài Tập CRUD DOM: Quản Lý Sản Phẩm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Nhấn nhẹ màu và đường viền giống ảnh */
+    .btn-blue {
+      background-color: #60a5fa; /* tailwind blue-400 */
+    }
+    .btn-blue:hover {
+      background-color: #3b82f6; /* blue-500 */
+    }
+    .thin-border {
+      border: 1px solid #e5e7eb; /* gray-200 */
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <div class="max-w-3xl mx-auto mt-10 p-6 bg-white rounded shadow">
+    <!-- Tiêu đề -->
+    <h1 class="text-2xl font-bold mb-6 text-center text-blue-500">
+      Bài Tập CRUD DOM: Quản Lý Sản Phẩm
+    </h1>
+
+   <!-- Form thêm sản phẩm -->
+<section class="mb-6">
+  <h2 class="text-lg font-semibold mb-2">Thêm Sản phẩm Mới</h2>
+  <div class="flex flex-col items-center space-y-4">
+    <input id="productName" type="text" placeholder="Tên Sản phẩm"
+           class="border border-gray-300 p-2 rounded w-80" />
+    <input id="productPrice" type="number" min="0" placeholder="Giá (VND)"
+           class="border border-gray-300 p-2 rounded w-80" />
+    <button id="addBtn"
+            class="bg-blue-400 text-white px-4 py-2 rounded w-80 hover:bg-blue-500">
+      Thêm Sản phẩm
+    </button>
+  </div>
+</section>
+
+
+    <!-- Bảng sản phẩm -->
+    <section>
+      <h2 class="text-lg font-semibold mb-2">Danh sách Sản phẩm</h2>
+      <table class="w-full border-collapse thin-border">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="thin-border p-2 w-16">ID</th>
+            <th class="thin-border p-2">Tên Sản phẩm</th>
+            <th class="thin-border p-2 w-40">Giá</th>
+            <th class="thin-border p-2 w-40">Thao tác</th>
+          </tr>
+        </thead>
+        <tbody id="productTable" class="bg-white">
+          <!-- Hàng sẽ render bằng JS -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
